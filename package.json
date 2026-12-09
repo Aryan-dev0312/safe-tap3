@@ -1,0 +1,19 @@
+{
+  "name": "safetap-emergency-system",
+  "version": "3.0.0",
+  "description": "SafeTap — Smart Personal Safety, Live Guardian Tracking & Emergency SOS System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "emergency",
+    "sos",
+    "personal-safety",
+    "pwa",
+    "gps-tracking",
+    "college-project"
+  ],
+  "license": "MIT"
+}
